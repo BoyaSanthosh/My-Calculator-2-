@@ -1,0 +1,46 @@
+
+<html>
+  <head>
+    <title>Peddeya Family</title>
+    <link rel="stylesheet" href="style.css">
+    <marquee>🙏welcome🙏</marquee>
+  </head>
+  <body>
+    <div class="calculator">
+      <h2>Peddaya Family</h2>
+      <input type="text" id="display" readonly>
+      <br><br>
+      <button class ="number" onclick="AddValue('7')">7</button>
+      <button class = "number" onclick="AddValue('8')">8</button>
+      <button class ="number" onclick="AddValue('9')">9</button>
+      <button class ="operator" onclick="AddValue('*')">*</button>
+    <button class="number" onclick="AddValue('(')">(</button>
+      <br><br>
+      <button class="number" onclick="AddValue('4')">4</button>
+      <button class="number" onclick="AddValue('5')">5</button>
+      <button class="number" onclick="AddValue('6')">6</button>
+      <button  class ="operator" onclick="AddValue('-')">-</button>
+      <button class="number" onclick="AddValue(')')">)</button>
+      <br><br>
+      <button class ="number" onclick="AddValue('1')">1</button>
+      <button class ="number" onclick="AddValue('2')">2</button>
+      <button class ="number"onclick="AddValue('3')">3</button>
+      <button class ="operator" onclick="AddValue('+')">+</button>
+      <button class ="number" onclick ="Sub()">⌫</button>
+      <br><br>
+      <button class = "clear" onclick="Clearall()">C</button>
+      <button class ="operator"  onclick="AddValue('%')">%</button>
+      <button class ="operator"  onclick="AddValue('/')">/</button>
+      <button class="equal" onclick="Calculate()">=</button>
+      <button class="number" onclick ="AddValue('0')">0</button>
+      
+    </div class="every">
+    <footer>
+    <h1> How Are You 😊👋✋🏻</h1>
+    <label for ="call" id="la">Type Your Name 😊 ✍️ </label>
+    <input type ="text" id="call">
+    <button onclick ="Name()" id=ll>Enter</button>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
